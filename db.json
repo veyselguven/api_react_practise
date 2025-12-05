@@ -1,0 +1,77 @@
+{
+  "posts": [
+    {
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "id": "4b67",
+      "title": "3",
+      "views": 234
+    },
+    {
+      "title": "9",
+      "views": 244533,
+      "id": "dff4"
+    },
+    {
+      "id": "3526",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "8a73",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "aa2b",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "bd99",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "095d",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "7d9e",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "e2fc",
+      "title": "Naber",
+      "views": 234
+    },
+    {
+      "id": "48c5",
+      "title": "Naber",
+      "views": 234
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
