@@ -31,25 +31,34 @@ function App() {
     console.log(response.data);
   };
 
+  const deletePostById = async (postId) => {
+    const response = await axios.delete(BASE_URL + postId);
+    console.log(response.data);
+  };
+
   useEffect(() => {
     // getPost();
     // getPostById(2);
-
     // const newPost = {
     //   title: "Naber",
     //   views: 234,
     // };
     // createPost(newPost);
-
-    let updatePost = {
-      title: "9",
-      views: 244533,
-    };
-
-    updatePosts("dff4", updatePost);
+    // let updatePost = {
+    //   title: "9",
+    //   views: 244533,
+    // };
+    // updatePosts("dff4", updatePost);
+    deletePostById("bd99");
   });
-  // getPost();
-  return <></>;
+  return (
+    <div>
+      React Mode on Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Sint tempora error eum reiciendis eos voluptatum, qui ducimus numquam
+      blanditiis, adipisci commodi, molestias eaque earum nisi mollitia libero
+      vel totam veniam!
+    </div>
+  );
 }
 
 export default App;
